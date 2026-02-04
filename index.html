@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pooling B2B | Global Marketplace</title>
+    <style>
+        :root {
+            --brand-orange: #ff6b00;
+            --brand-hover: #e65a00;
+            --bg-light: #f4f7f6;
+            --text-main: #1a1a1b;
+            --sidebar-width: 240px;
+        }
+
+        body { font-family: 'Inter', system-ui, sans-serif; margin: 0; background: var(--bg-light); color: var(--text-main); display: flex; }
+
+        /* Sidebar Navigation */
+        aside {
+            width: var(--sidebar-width);
+            background: #ffffff;
+            height: 100vh;
+            position: fixed;
+            border-right: 1px solid #e1e4e8;
+            padding: 2rem 1rem;
+        }
+
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--brand-orange); text-decoration: none; display: block; margin-bottom: 2rem; }
+        
+        .nav-item { padding: 12px; color: #57606a; text-decoration: none; display: block; border-radius: 8px; font-weight: 500; margin-bottom: 5px; }
+        .nav-item:hover { background: #fff5ed; color: var(--brand-orange); }
+        .nav-active { background: var(--brand-orange); color: white !important; }
+
+        /* Main Content Area */
+        main { margin-left: var(--sidebar-width); flex: 1; padding: 2rem 3rem; }
+
+        header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+        
+        .search-box { background: white; border: 1px solid #ddd; padding: 10px 20px; border-radius: 10px; width: 400px; outline: none; }
+        .search-box:focus { border-color: var(--brand-orange); }
+
+        /* Marketplace Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+
+        .product-card { background: white; border-radius: 16px; padding: 1.5rem; border: 1px solid #e1e4e8; transition: transform 0.2s; position: relative; }
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+
+        .status-tag { background: #fff5ed; color: var(--brand-orange); font-size: 0.75rem; font-weight: 700; padding: 4px 10px; border-radius: 6px; display: inline-block; margin-bottom: 1rem; }
+
+        .price { font-size: 1.5rem; font-weight: 800; margin: 1rem 0; }
+        
+        /* Progress Bar */
+        .progress-label { display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; margin-bottom: 8px; }
+        .bar-bg { background: #eee; height: 10px; border-radius: 5px; overflow: hidden; margin-bottom: 1.5rem; }
+        .bar-fill { background: linear-gradient(90deg, #ff9e00, var(--brand-orange)); height: 100%; width: 75%; }
+
+        .btn-action { background: var(--brand-orange); color: white; border: none; padding: 12px; border-radius: 10px; width: 100%; font-weight: 700; cursor: pointer; transition: 0.3s; }
+        .btn-action:hover { background: var(--brand-hover); }
+
+        h1 { font-size: 1.8rem; margin: 0; }
+    </style>
+</head>
+<body>
+
+    <aside>
+        <a href="#" class="logo">PoolingB2B</a>
+        <nav>
+            <a href="#" class="nav-item nav-active">Dashboard</a>
+            <a href="#" class="nav-item">Active Pools</a>
+            <a href="#" class="nav-item">Negotiations</a>
+            <a href="#" class="nav-item">Order History</a>
+            <a href="#" class="nav-item">Account Settings</a>
+        </nav>
+    </aside>
+
+    <main>
+        <header>
+            <h1>Live Marketplace</h1>
+            <input type="text" class="search-box" placeholder="Search by industry, material, or MOQ...">
+        </header>
+
+        <div class="grid">
+            <div class="product-card">
+                <span class="status-tag">ACTIVE POOL</span>
+                <h3>Premium Steel Sheets</h3>
+                <p style="color: #666; font-size: 0.9rem;">Grade A-36 Industrial Standard</p>
+                <div class="price">$32.50 <span style="font-size: 0.8rem; color: #999;">/ unit</span></div>
+                
+                <div class="progress-label">
+                    <span>Pool Progress</span>
+                    <span>750 / 1000 units</span>
+                </div>
+                <div class="bar-bg">
+                    <div class="bar-fill"></div>
+                </div>
+
+                <button class="btn-action">Join Negotiation</button>
+            </div>
+
+            <div class="product-card">
+                <span class="status-tag">HOT LEAD</span>
+                <h3>Eco-Polymer Resin</h3>
+                <p style="color: #666; font-size: 0.9rem;">Sustainability Certified (Recycled)</p>
+                <div class="price">$14.20 <span style="font-size: 0.8rem; color: #999;">/ unit</span></div>
+                
+                <div class="progress-label">
+                    <span>Pool Progress</span>
+                    <span>420 / 2000 units</span>
+                </div>
+                <div class="bar-bg">
+                    <div class="bar-fill" style="width: 21%;"></div>
+                </div>
+
+                <button class="btn-action">View Details</button>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
